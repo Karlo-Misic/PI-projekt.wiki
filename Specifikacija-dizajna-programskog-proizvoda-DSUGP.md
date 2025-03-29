@@ -185,7 +185,7 @@ Klasa osoba: sadrži id tipa int, ime i prezime tipa string. Svi atributi i sve 
 # 2.5. Kompletan model podataka (ERA dijagram)
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/Entity%20Relationship%20Diagram1.jpg" alt="Slika 12. Kompletan model podataka (ERA dijagram)" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/Entity%20Relationship%20Diagram1.jpg" alt="Slika 12. Kompletan model podataka (ERA dijagram)" width="800">
 </p>
 <p align="center">Slika 12. Kompletan model podataka (ERA dijagram)</p>
 
