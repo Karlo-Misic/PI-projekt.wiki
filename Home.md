@@ -233,25 +233,25 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 # 5. SKICE ZASLONA
 ## 5.1. Skica zaslona za Prijavu u sustav
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/prijava_u_sustav.PNG" alt="Prijava u sustav" width="500" height="400">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/prijava_u_sustav.PNG" alt="Prijava u sustav" width="500" height="400">
 </p>
 
 ## 5.2. Skica zaslona za Ispis strukturiranog izvještaja (informacija)
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/strukturni_ispis.png" alt="Strukturni ispis" width="725" height="500">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/strukturni_ispis.png" alt="Strukturni ispis" width="725" height="500">
 </p>
 
 ## 5.3. Skica zaslona za Definiranje autobusnih stanica, vozne linije i voznog reda
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/definiranje.png" alt="Definiranje" width="725" height="500">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/definiranje.png" alt="Definiranje" width="725" height="500">
 </p>
 
 ## 5.4. Skica zaslona za Praćenje lokacije autobusa
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/lokacija.png" alt="Lokacija" width="725" height="500">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/lokacija.png" alt="Lokacija" width="725" height="500">
 </p>
 
 ## 5.5.	Skica zaslona za Definiranje vozila u voznom parku poduzeća
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/definiranje_vozila.png" alt="Definiranje vozila u voznom parku poduzeća" width="725" height="500">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/definiranje_vozila.png" alt="Definiranje vozila u voznom parku poduzeća" width="725" height="500">
 </p>
