@@ -39,7 +39,7 @@ Definiranje voznog reda (FZ-10): Zaposlenici mogu definirati vožnje i raspored 
 Autentifikacija korisnika (FZ-11): Korisnici moraju proći autentifikaciju (kao što je unos korisničkog imena i lozinke) kako bi pristupili sustavu. Ovo osigurava siguran pristup samo ovlaštenim korisnicima.
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/UC1.jpg" alt="Slika 1. Use Case dijagram" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/UC1.jpg" alt="Slika 1. Use Case dijagram" width="800">
 </p>
 <p align="center">Slika 1. Use Case dijagram</p>
 
@@ -67,12 +67,12 @@ Alternativni procesi | (A) Brisanje voznog reda: (1 – 2) Kao i standardni proc
 ## 2.2.2. Skice ekrana uključenih u UC1
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/vozni%20red.PNG" alt="Slika 2. Skica 1 definiranje voznog reda" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/vozni%20red.PNG" alt="Slika 2. Skica 1 definiranje voznog reda" width="800">
 </p>
 <p align="center">Slika 2. Skica 1 definiranje voznog reda</p>
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/vozni%20red%20%2B.PNG" alt="Slika 3. Skica 2 definiranje voznog reda" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/vozni%20red%20%2B.PNG" alt="Slika 3. Skica 2 definiranje voznog reda" width="800">
 </p>
 <p align="center">Slika 3. Skica 2 definiranje voznog reda</p>
 
@@ -81,7 +81,7 @@ Prikaz skica za definiranje voznog reda. Zaposlenik može u bilo kojem trenutku 
 ## 2.2.3. Dijagram slijeda UC1
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/Sequence%20Diagram1.jpg" alt="Slika 4. Definiranje voznog reda (dijagram slijeda)" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/Sequence%20Diagram1.jpg" alt="Slika 4. Definiranje voznog reda (dijagram slijeda)" width="800">
 </p>
 <p align="center">Slika 4. Definiranje voznog reda (dijagram slijeda)</p>
 
@@ -90,7 +90,7 @@ Zaposlenik se prijavljuje u sustav unosom korisničkog imena i lozinke. Sustav p
 ## 2.2.4. Dijagram aktivnosti UC1
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/Activity%20Diagram1.jpg" alt="Slika 5. Definiranje voznog reda (dijagram aktivnosti)" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/Activity%20Diagram1.jpg" alt="Slika 5. Definiranje voznog reda (dijagram aktivnosti)" width="800">
 </p>
 <p align="center">Slika 5. Definiranje voznog reda (dijagram aktivnosti)</p>
 
@@ -100,7 +100,7 @@ Zaposlenik pokreće proces prijave u sustav. Nakon prijave, odabire definiranje 
 ## 2.2.5. Dijagram klasa UC1
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/Class%20Diagram1.jpg" alt="Slika 6. Definiranje voznog reda (dijagram klasa)" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/Class%20Diagram1.jpg" alt="Slika 6. Definiranje voznog reda (dijagram klasa)" width="800">
 </p>
 <p align="center">Slika 6. Definiranje voznog reda (dijagram klasa)</p>
 
@@ -128,7 +128,7 @@ Alternativni procesi | (A) Nedostatak podataka: (1) Kao standardni proces, (2') 
 ## 2.3.2. Skice ekrana uključenih u UC2
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/strukturni_ispis.png" alt="Slika 7. Strukturirani ispis izvještaja" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/strukturni_ispis.png" alt="Slika 7. Strukturirani ispis izvještaja" width="800">
 </p>
 <p align="center">Slika 7. Strukturirani ispis izvještaja</p>
 
@@ -137,7 +137,7 @@ Skica ekrana za strukturirani ispis odabranog izvještaja. Na skici se vidi da z
 ## 2.3.3. Dijagram slijeda UC2
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/Strukturirarni%20izvjestaj%20(dijagram%20slijeda).jpg" alt="Slika 8. Strukturirani ispis izvještaja (dijagram slijeda)" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/Strukturirarni%20izvjestaj%20(dijagram%20slijeda).jpg" alt="Slika 8. Strukturirani ispis izvještaja (dijagram slijeda)" width="800">
 </p>
 <p align="center">Slika 8. Strukturirani ispis izvještaja (dijagram slijeda)</p>
 
@@ -147,7 +147,7 @@ Zaposlenik se prijavljuje u sustav tako što unosi korisničko ime i lozinku u T
 ## 2.3.4. Dijagram aktivnosti UC2
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/Strukturirani%20izvje%C5%A1taj%20(dijagram%20aktivnosti).jpg" alt="Slika 9. Strukturirani ispis izvještaja (dijagram aktivnosti)" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/Strukturirani%20izvje%C5%A1taj%20(dijagram%20aktivnosti).jpg" alt="Slika 9. Strukturirani ispis izvještaja (dijagram aktivnosti)" width="800">
 </p>
 <p align="center">Slika 9. Strukturirani ispis izvještaja (dijagram aktivnosti)</p>
 
@@ -156,7 +156,7 @@ Zaposlenik pokreće proces prijave u sustav. Nakon prijave, odabire vrstu izvje�
 ## 2.3.5. Dijagram klasa UC2
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/Dijagram%20klasa%20izvjestaj.jpg" alt="Slika 10. Strukturirani ispis izvještaja (dijagram klasa)" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/Dijagram%20klasa%20izvjestaj.jpg" alt="Slika 10. Strukturirani ispis izvještaja (dijagram klasa)" width="800">
 </p>
 <p align="center">Slika 10. Strukturirani ispis izvještaja (dijagram klasa)</p>
 
@@ -177,7 +177,7 @@ Klasa osoba: sadrži id tipa int, ime i prezime tipa string. Svi atributi i sve 
 # 2.4. Kompletan dijagram klasa
 
 <p align="center">
-  <img src="https://github.com/foivz/pi2024-zadace-Karlo-Misic/blob/Karlo-Misic-patch-1/Documentation/Kompletan%20dijagram%20klasa.jpg" alt="Slika 11. Kompletan dijagram klasa" width="800">
+  <img src="https://github.com/Karlo-Misic/PI-projekt/blob/master/Documentation/Kompletan%20dijagram%20klasa.jpg" alt="Slika 11. Kompletan dijagram klasa" width="800">
 </p>
 <p align="center">Slika 11. Kompletan dijagram klasa</p>
 
